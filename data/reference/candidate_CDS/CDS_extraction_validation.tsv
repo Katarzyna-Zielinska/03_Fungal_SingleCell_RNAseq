@@ -1,0 +1,4 @@
+gene_id	gene_name	protein_id	fasta_location	fasta_length	gtf_CDS_length	length_difference	sequence_file
+YLR162W-A	RRT15	NP_878128.1	490406..490594	189	186	3	data/reference/candidate_CDS/YLR162W-A.fasta
+YLR272C	YCS4	NP_013374.1	complement(683672..687202)	3531	3528	3	data/reference/candidate_CDS/YLR272C.fasta
+YLR305C	STT4	NP_013408.1	complement(738161..743863)	5703	5700	3	data/reference/candidate_CDS/YLR305C.fasta
