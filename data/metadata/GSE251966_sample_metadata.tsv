@@ -1,0 +1,8 @@
+sample_id	geo_accession	experiment	replicate	organisms	strains_source_annotation	ploidy	growth_phase	local_raw_matrix_available	reference_genomes	notes
+exp1s1	GSM7990653	exp1	1	Candida albicans;Saccharomyces cerevisiae	ATCC 3147;S288C	diploid	log growth	yes	Candida reference: SC5314; Saccharomyces reference: S288C	Mixed-species sample
+exp1s2	GSM7990654	exp1	2	Candida albicans;Saccharomyces cerevisiae	ATCC 3147;S288C	diploid	log growth	yes	Candida reference: SC5314; Saccharomyces reference: S288C	Mixed-species sample
+exp1s3	GSM7990655	exp1	3	Candida albicans;Saccharomyces cerevisiae	ATCC 3147;S288C	diploid	log growth	yes	Candida reference: SC5314; Saccharomyces reference: S288C	Mixed-species sample
+exp2s1	GSM7990656	exp2	1	Candida albicans;Saccharomyces cerevisiae	ATCC 3147;S288C;BY4741	diploid;haploid	log growth	no	Reference genomes require confirmation	GEO sample available; local raw matrices not present
+exp2s2	GSM7990657	exp2	2	Candida albicans;Saccharomyces cerevisiae	ATCC 3147;S288C;BY4741	diploid;haploid	log growth	no	Reference genomes require confirmation	GEO sample available; local raw matrices not present
+exp3s1	GSM7990658	exp3	1	Saccharomyces cerevisiae	S288C;BY4741	diploid;haploid	log growth	yes	Saccharomyces reference: S288C	Single-species sample; two S. cerevisiae strains
+exp3s2	GSM7990659	exp3	2	Saccharomyces cerevisiae	S288C;BY4741	diploid;haploid	log growth	yes	Saccharomyces reference: S288C	Single-species sample; two S. cerevisiae strains; matrix recovered from GEO

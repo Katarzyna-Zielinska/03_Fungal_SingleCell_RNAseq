@@ -1,0 +1,7 @@
+sample_id	organism	condition	time_hours	replicate	GSM
+CA_FLC_CTRL_R1	Candida_albicans	control	0	1	GSM5379907
+CA_FLC_15H_R1	Candida_albicans	fluconazole	1.5	1	GSM5379908
+CA_FLC_3H_R1	Candida_albicans	fluconazole	3	1	GSM5379909
+CA_FLC_CTRL_R2	Candida_albicans	control	0	2	GSM5379910
+CA_FLC_15H_R2	Candida_albicans	fluconazole	1.5	2	GSM5379911
+CA_FLC_3H_R2	Candida_albicans	fluconazole	3	2	GSM5379912
