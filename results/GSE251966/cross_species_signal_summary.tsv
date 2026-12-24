@@ -1,0 +1,13 @@
+sample	cross_species_category	barcode_count	sample_total	percentage
+exp1s1	moderate_cross_species_signal	50	645	7.75
+exp1s1	sc288_only_or_dominant	460	645	71.32
+exp1s1	sc5314_only_or_dominant	128	645	19.84
+exp1s1	strong_cross_species_signal	7	645	1.09
+exp1s2	moderate_cross_species_signal	55	1034	5.32
+exp1s2	sc288_only_or_dominant	789	1034	76.31
+exp1s2	sc5314_only_or_dominant	167	1034	16.15
+exp1s2	strong_cross_species_signal	23	1034	2.22
+exp1s3	moderate_cross_species_signal	52	1535	3.39
+exp1s3	sc288_only_or_dominant	1225	1535	79.8
+exp1s3	sc5314_only_or_dominant	219	1535	14.27
+exp1s3	strong_cross_species_signal	39	1535	2.54

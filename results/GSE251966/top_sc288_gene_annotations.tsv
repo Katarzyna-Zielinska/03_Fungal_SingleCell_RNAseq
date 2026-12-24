@@ -1,0 +1,12 @@
+gene_id	seqid	start	end	strand	biotype	gene_name	description
+YBL072C	NC_001134.8	88523	89125	-	protein_coding	RPS8A	
+YBR118W	NC_001134.8	477671	479047	+	protein_coding	TEF2	
+YDR385W	NC_001136.10	1243230	1245758	+	protein_coding	EFT2	
+YER102W	NC_001137.3	363100	363702	+	protein_coding	RPS8B	
+YLR131C	NC_001144.5	404510	406822	-	protein_coding	ACE2	
+YLR262C-A	NC_001144.5	669468	669662	-	protein_coding	TMA7	
+YLR272C	NC_001144.5	683672	687202	-	protein_coding	YCS4	
+YLR287C	NC_001144.5	710991	712058	-	protein_coding		
+YLR305C	NC_001144.5	738161	743863	-	protein_coding	STT4	
+YOR133W	NC_001147.6	575098	577626	+	protein_coding	EFT1	
+YPR080W	NC_001148.4	700594	701970	+	protein_coding	TEF1	

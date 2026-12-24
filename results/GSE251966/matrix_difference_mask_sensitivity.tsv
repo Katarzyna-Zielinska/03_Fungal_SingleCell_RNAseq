@@ -1,0 +1,10 @@
+sample	mask	n_features_removed	delta_sc288	delta_sc5314	delta_total
+exp1s1	all_features	0	957444.0	1975.0	959419.0
+exp1s1	basic_rDNA	22	7825.0	1975.0	9800.0
+exp1s1	extended_rDNA	28	784.0	1975.0	2759.0
+exp1s2	all_features	0	978318.0	2070.0	980388.0
+exp1s2	basic_rDNA	22	9929.0	2070.0	11999.0
+exp1s2	extended_rDNA	28	1485.0	2070.0	3555.0
+exp1s3	all_features	0	629665.0	1058.0	630723.0
+exp1s3	basic_rDNA	22	6587.0	1058.0	7645.0
+exp1s3	extended_rDNA	28	870.0	1058.0	1928.0

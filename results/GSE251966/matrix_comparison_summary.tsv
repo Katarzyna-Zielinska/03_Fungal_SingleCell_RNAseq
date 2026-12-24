@@ -1,0 +1,16 @@
+sample	matrix	scope	barcode_count	sc288_dominant	sc5314_dominant	mixed_below_80pct	no_signal	unique_changed	unique_mult_changed	non_rDNA_agreement
+exp1s1	matrix.mtx	all	645	466.0	178.0	1.0	0.0			
+exp1s1	matrix.mtx	non_rDNA	645	466.0	178.0	1.0	0.0			
+exp1s1	UniqueAndMult-Uniform.mtx	all	645	644.0	0.0	1.0	0.0			
+exp1s1	UniqueAndMult-Uniform.mtx	non_rDNA	645	466.0	116.0	63.0	0.0			
+exp1s1	matrix_comparison	classification_change	645					0.0	179.0	583.0
+exp1s2	matrix.mtx	all	1034	798.0	223.0	13.0	0.0			
+exp1s2	matrix.mtx	non_rDNA	1034	798.0	224.0	12.0	0.0			
+exp1s2	UniqueAndMult-Uniform.mtx	all	1034	1032.0	0.0	2.0	0.0			
+exp1s2	UniqueAndMult-Uniform.mtx	non_rDNA	1034	799.0	161.0	74.0	0.0			
+exp1s2	matrix_comparison	classification_change	1034					1.0	235.0	970.0
+exp1s3	matrix.mtx	all	1535	1244.0	267.0	24.0	0.0			
+exp1s3	matrix.mtx	non_rDNA	1535	1244.0	267.0	24.0	0.0			
+exp1s3	UniqueAndMult-Uniform.mtx	all	1535	1534.0	0.0	1.0	0.0			
+exp1s3	UniqueAndMult-Uniform.mtx	non_rDNA	1535	1249.0	174.0	112.0	0.0			
+exp1s3	matrix_comparison	classification_change	1535					0.0	286.0	1437.0

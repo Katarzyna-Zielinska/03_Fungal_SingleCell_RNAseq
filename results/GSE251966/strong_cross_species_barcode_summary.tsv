@@ -1,0 +1,4 @@
+sample	n	median_sc288_genes	median_sc5314_genes	median_min_species_genes	median_gene_count_ratio	min_sc288_genes	min_sc5314_genes
+exp1s1	7	27.0	189.0	27.0	0.08441558441558442	12	77
+exp1s2	23	298.0	298.0	136.0	0.3215130023640662	10	71
+exp1s3	39	225.0	137.0	104.0	0.34334763948497854	6	55
