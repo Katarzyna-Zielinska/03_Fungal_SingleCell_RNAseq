@@ -1,0 +1,9 @@
+Normalization sensitivity analysis
+
+Genes compared: 6148
+
+Correlation LFC 1.5h: 1
+Correlation LFC 3h: 1
+
+ERG genes significant at 1.5h (poscounts): 445
+ERG genes significant at 3h (poscounts): 815
