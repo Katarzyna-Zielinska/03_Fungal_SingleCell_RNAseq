@@ -1,0 +1,11 @@
+                                         nUnmapped       23553521
+                                        nNoFeature        3241465
+                                     nAmbigFeature       56597074
+                             nAmbigFeatureMultimap       54451364
+                                          nTooMany              0
+                                     nNoExactMatch         129756
+                                       nExactMatch      206525219
+                                            nMatch       61437508
+                                      nMatchUnique        4871421
+                                     nCellBarcodes         142228
+                                             nUMIs         932002
