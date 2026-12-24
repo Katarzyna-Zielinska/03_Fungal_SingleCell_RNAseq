@@ -1,0 +1,7 @@
+"sample_id","condition","time_hours","replicate","retained_cells","min_features","max_features","unique_cells"
+"CA_FLC_CTRL_R1","control",0,1,5971,230,1900,TRUE
+"CA_FLC_15H_R1","fluconazole",1.5,1,4899,377,1997,TRUE
+"CA_FLC_3H_R1","fluconazole",3,1,4613,387,1997,TRUE
+"CA_FLC_CTRL_R2","control",0,2,3670,200,1370,TRUE
+"CA_FLC_15H_R2","fluconazole",1.5,2,3657,381,1998,TRUE
+"CA_FLC_3H_R2","fluconazole",3,2,3025,375,1993,TRUE

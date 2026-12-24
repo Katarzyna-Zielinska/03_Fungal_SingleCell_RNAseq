@@ -1,0 +1,7 @@
+"sample_id","replicate","condition","total_before","retained","removed","retained_percent"
+"CA_FLC_CTRL_R1",1,"control",5973,5971,2,99.97
+"CA_FLC_15H_R1",1,"fluconazole",4937,4899,38,99.23
+"CA_FLC_3H_R1",1,"fluconazole",4652,4613,39,99.16
+"CA_FLC_CTRL_R2",2,"control",4273,3670,603,85.89
+"CA_FLC_15H_R2",2,"fluconazole",3696,3657,39,98.94
+"CA_FLC_3H_R2",2,"fluconazole",3047,3025,22,99.28
