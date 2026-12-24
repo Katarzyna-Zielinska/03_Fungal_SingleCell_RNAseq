@@ -1,0 +1,7 @@
+"replicate","sample_id","condition","time_hours","nFeature_RNA.median","nFeature_RNA.mean","nFeature_RNA.q25","nFeature_RNA.q75","nCount_RNA.median","nCount_RNA.mean","nCount_RNA.q25","nCount_RNA.q75"
+"Replicate 1","CA_FLC_CTRL_R1","control",0.0, 510.0000, 566.5500, 382.0000, 695.0000, 785.0000, 953.2485, 545.0000,1183.0000
+"Replicate 2","CA_FLC_CTRL_R2","control",0.0, 324.0000, 353.4542, 236.0000, 433.0000, 455.0000, 533.8750, 311.0000, 658.0000
+"Replicate 1","CA_FLC_15H_R1","fluconazole",1.5, 817.0000, 895.7474, 628.0000,1097.0000,1586.0000,1962.9415,1084.0000,2480.0000
+"Replicate 2","CA_FLC_15H_R2","fluconazole",1.5, 918.0000, 970.1469, 692.0000,1181.0000,1865.0000,2167.7527,1227.7500,2717.7500
+"Replicate 1","CA_FLC_3H_R1","fluconazole",3.0, 921.0000, 952.6339, 687.0000,1157.0000,1877.0000,2133.4334,1235.2500,2681.0000
+"Replicate 2","CA_FLC_3H_R2","fluconazole",3.0, 896.0000, 938.3380, 692.0000,1126.5000,1690.0000,1928.2383,1160.5000,2401.5000
