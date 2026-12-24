@@ -6,12 +6,12 @@ Samples: 6
 1.5h vs control
 
 out of 6148 with nonzero total read count
-adjusted p-value < 0.1
-LFC > 0 (up)       : 338, 5.5%
-LFC < 0 (down)     : 331, 5.4%
+adjusted p-value < 0.05
+LFC > 0 (up)       : 231, 3.8%
+LFC < 0 (down)     : 228, 3.7%
 outliers [1]       : 0, 0%
-low counts [2]     : 239, 3.9%
-(mean count < 8)
+low counts [2]     : 120, 2%
+(mean count < 4)
 [1] see 'cooksCutoff' argument of ?results
 [2] see 'independentFiltering' argument of ?results
 
@@ -20,9 +20,9 @@ NULL
 3h vs control
 
 out of 6148 with nonzero total read count
-adjusted p-value < 0.1
-LFC > 0 (up)       : 528, 8.6%
-LFC < 0 (down)     : 558, 9.1%
+adjusted p-value < 0.05
+LFC > 0 (up)       : 395, 6.4%
+LFC < 0 (down)     : 413, 6.7%
 outliers [1]       : 0, 0%
 low counts [2]     : 239, 3.9%
 (mean count < 8)
