@@ -393,8 +393,6 @@ All paths are relative to the project root.
 
 ## 7. Figures and visual outputs
 
-### Experiment 1 --- UMAP by sample
-
 This plot is used to inspect how barcodes from the analysed samples
 distribute in the UMAP embedding. Sample-associated structure should be
 evaluated alongside cluster-composition tests and other QC evidence.
