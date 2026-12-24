@@ -1,0 +1,3 @@
+GO_ID	term	namespace	enrichment	study_count	study_total	population_count	population_total	p_uncorrected	p_fdr_bh	depth	study_genes_CGD
+GO:0003735	structural constituent of ribosome	MF	p	0	448	51	1412	3.5715264532050962e-09	2.0741725096513947e-06	2	
+GO:0005198	structural molecule activity	MF	p	3	448	74	1412	3.687417794935813e-09	2.0741725096513947e-06	1	CAL0000190019;CAL0000192308;CAL0000198602
