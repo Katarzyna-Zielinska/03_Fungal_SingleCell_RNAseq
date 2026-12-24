@@ -1,0 +1,7 @@
+sample_id	replicate	condition	time_hours	n_cells	total_UMI
+CA_FLC_CTRL_R1	1	control	0	5971	5681906
+CA_FLC_15H_R1	1	fluconazole	1.5	4899	9361843
+CA_FLC_3H_R1	1	fluconazole	3	4613	9619268
+CA_FLC_CTRL_R2	2	control	0	3670	2148294
+CA_FLC_15H_R2	2	fluconazole	1.5	3657	7700959
+CA_FLC_3H_R2	2	fluconazole	3	3025	5712585
