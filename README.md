@@ -389,8 +389,9 @@ Examples of documented scripts:
   `scripts/116_exp2_candidate_tier_classification.py`         Candidate review-tier
                                                               classification
 
-  `scripts/117_exp2_tier_quality_comparison.py`               Quality comparison across candidate
+  `scripts/117_exp2_tier_quality_comparison.py`               Quality comparison across candidate 
                                                               tiers
+                                                              
   -----------------------------------------------------------------------------------------------
 
 Key machine-readable outputs:
